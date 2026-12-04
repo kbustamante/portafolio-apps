@@ -133,4 +133,4 @@ function giftUI(){return D.personalizedGift?`<section class="gift-panel gap"><sp
 function pickPhoto(k,label){draft.photo=k;if(shoe)draft.color=label;draw()}
 
 function branchPicker(){return D.branches?`<label for="branch">Sede de retiro solicitada</label><select id="branch" onchange="customer('branch',this.value)"><option value="">A coordinar</option>${D.branches.map(b=>`<option ${S.customer.branch===b?'selected':''}>${E(b)}</option>`).join('')}</select><p class="hint smallgap">La tienda confirma existencias en la sede elegida.</p>`:''}
-</script></body></html>
+</script><!--volver--><a id="pf-volver" href="../el-vigia/" aria-label="Volver a El Vigía" style="position:fixed;left:0;top:50%;z-index:2147483647;display:flex;align-items:center;justify-content:center;width:26px;height:56px;background:#0d0c0acc;color:#f3ede2;border:1px solid #d5b26e;border-left:0;border-radius:0 14px 14px 0;font:400 28px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px #0005">‹</a><!--/volver--></body></html>
