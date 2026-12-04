@@ -127,4 +127,4 @@ function draw(){const n=count();document.getElementById('app').innerHTML=`<div c
 addEventListener('storage',e=>{if(e.key=='parn_orders'){if(page=='caja')toast('Pedidos actualizados');if(['caja','track','home'].includes(page))draw()}});
 if(qs.has('caja'))page='caja';
 draw();
-</script><!--volver--><a href="../el-vigia/" aria-label="Volver a El Vigía" style="position:fixed;left:0;top:50%;z-index:99;display:flex;align-items:center;justify-content:center;width:26px;height:56px;background:#0d0c0acc;color:#f3ede2;border:1px solid #d5b26e;border-left:0;border-radius:0 14px 14px 0;font:400 28px/1 system-ui;text-decoration:none">‹</a><!--/volver--></body></html>
+</script><!--volver--><a id="pf-volver" href="../el-vigia/" aria-label="Volver a El Vigía" style="position:fixed;left:0;top:50%;z-index:2147483647;display:flex;align-items:center;justify-content:center;width:26px;height:56px;background:#0d0c0acc;color:#f3ede2;border:1px solid #d5b26e;border-left:0;border-radius:0 14px 14px 0;font:400 28px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px #0005">‹</a><!--/volver--></body></html>
